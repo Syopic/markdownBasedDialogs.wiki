@@ -1,4 +1,4 @@
-## Dialog tree based on wiki
+## Dialogue tree based on wiki
 
 Dark screen, barely noticeable high-frequency squeak. A command prompt appears at the bottom of the screen
 
