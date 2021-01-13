@@ -2,7 +2,7 @@
 
 Dark screen, barely noticeable high-frequency squeak. A command prompt appears at the bottom of the screen
 
-![image](https://user-images.githubusercontent.com/5967566/84481429-bd5cb080-ac9e-11ea-8996-5f8893d60266.png)
+![image](https://github.com/Syopic/markdownBasedDialogs/blob/master/1_begin.gif?raw=true)
 
 ... initializing the backup system ... starting the integrity check system ..
 ... violations in the system of knowledge accumulation
