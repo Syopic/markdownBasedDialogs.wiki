@@ -5,9 +5,13 @@ Dark screen, barely noticeable high-frequency squeak. A command prompt appears a
 ![image](https://github.com/Syopic/markdownBasedDialogs/blob/master/1_begin.gif?raw=true)
 
 ... initializing the backup system ... starting the integrity check system ..
+
 ... violations in the system of knowledge accumulation
+
 ... start recovery system ... failure ...
+
 ... boot the system with the initial parameters
+
 
 ...
 
