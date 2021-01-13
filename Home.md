@@ -1,18 +1,18 @@
-## Дерево діалогів на базі wiki
+## Dialog tree based on wiki
 
-Темний екран, чути ледь помітний високочастотний писк. Внизу екрана зявляється командний рядок
+Dark screen, barely noticeable high-frequency squeak. A command prompt appears at the bottom of the screen
 
 ![image](https://user-images.githubusercontent.com/5967566/84481429-bd5cb080-ac9e-11ea-8996-5f8893d60266.png)
 
-... ініціалізація резервної системи ... запуск системи перевірки цілісності.. 
-... порушення в системі накопичення знань
-... запуск системи відновлення ... відмова...
-... завантаження системи з початковими параметрами
+... initializing the backup system ... starting the integrity check system ..
+... violations in the system of knowledge accumulation
+... start recovery system ... failure ...
+... boot the system with the initial parameters
 
 ...
 
-_В статусному рядку зявляється сигнал SOS._
+_An SOS signal appears in the status bar._
  
-Рятувльна капсула N345, просить допомоги...
-- [[N345, це борт PLC 12, чую ваш сигнал і бачу вас на радарі. Як справи? ]]
-- [[Зробити вигляд, що сигналу не має|Home]]
+Rescue capsule N345, asking for help...
+- [[N345, this is a PLC12, I hear your signal and see you on the radar. How are you? ]]
+- [[Pretend there is no signal|Home]]
